@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#name-count,
+#email-count,
+#char-count {
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.error-msg {
+    display: none;
+    color: red;
+    font-size: 0.9rem;
+}
+
+#validation-message {
+    color: red;
+    margin-top: 10px;
+}
+
+.feedback-entry {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #fafafa;
+}
+
+.tooltip {
+    display: none;
+    color: #555;
+    font-size: 0.85rem;
+    margin-top: 4px;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Feedback Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>User Feedback Form</h1>
+
+    <form id="feedback-form" novalidate>
+
+      <div class="field-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+
+        <p id="name-count">Name: 0 characters</p>
+
+        <span class="error-msg" id="name-error">Name is required.</span>
+      </div>
+
+      <div class="field-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <p id="email-count">Email: 0 characters</p>
+
+        <span class="error-msg" id="email-error">A valid email is required.</span>
+      </div>
+
+      <div class="field-group">
+        <label for="comments">Comments:</label>
+        <textarea id="comments" name="comments" rows="5" maxlength="300"></textarea>
+
+        <span class="tooltip">Tell us what you think, max 300 characters</span>
+      </div>
+
+      <p id="char-count">Characters: 0 / 300</p>
+
+      <button type="submit">Submit Feedback</button>
+
+      <p id="validation-message"></p>
+
+    </form>
+
+    <h2>Feedback Entries</h2>
+    <div id="feedback-display"></div>
+  </div>
+
+  <script src="cp_1.js"></script>
+</body>
+</html>
